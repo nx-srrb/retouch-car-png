@@ -1,0 +1,4 @@
+interface:
+  display_name: "汽车精修与透明抠图"
+  short_description: "仅凭车企官网高清原图换牌，保持字标清晰、位置和占比不变，精修车漆并输出透明 PNG"
+  default_prompt: "请用 $retouch-car-png 精修这张汽车照片，仅依据车企官网原图换牌，保持文字清晰、范围和位置不变，去除风挡贴纸和环境杂影，保留原车细节及漆面质感，交付透明 PNG。"
